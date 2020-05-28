@@ -16,9 +16,10 @@ Welcome to the ScrumPokerOSS wiki!
     2. Configure firebase public/script/firebaseScript.js ---> firebaseConfig
     3. Download firebase cli
     4. Go To functions: 
-    5. run command: npm install firebase-functions@latest firebase-admin@latest --save
-                    npm install -g firebase-tools
-                    npm install cors
+    5. Run commands:
+       1. `npm install firebase-functions@latest firebase-admin@latest --save`     
+       2. `npm install -g firebase-tools`
+       3. `npm install cors`
     6. Go back to Home and run : firebase deploy
     7. Open the link and you are ready to go.
 
