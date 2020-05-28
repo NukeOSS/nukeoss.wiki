@@ -28,28 +28,28 @@ Welcome to the ScrumPokerOSS wiki!
 ## How to Contribute:
 
 1. Make fork of the repository
-2. Clone your fork
+2. Clone your fork:
 `git clone <your repository ssh>`
 
-3. Create a branch
+3. Create a branch:
 `git branch <your branch name>`
 
-4. Cheackout branch
-`git branch <your branch name>`
+4. Checkout branch:
+`git checkout <your branch name>`
 
 5. Make Changes
-6. Add Changes
+6. Add Changes:
 `git add <filepath/filename>`
 
-7. Commit Changes
+7. Commit Changes:
 `git commit -option`
 
-8. Push your Changes 
+8. Push your Changes:
 `git Push -option`
 
 9. Raise a pull request to Upstream Master branch
 
-**Note:** Please add upstream to your fork
+**Note:** Please add upstream to your fork remote
 
 ### For any queries, Please contact our team.
 
