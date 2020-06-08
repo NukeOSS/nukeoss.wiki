@@ -9,7 +9,7 @@ Welcome to the ScrumPokerOSS wiki!
 
 ## How to setup nukeoss-ui (using CLI): 
 
-1. Setup firebase project. (Please Follow the wiki to setup firebase)
+1. Setup firebase project. (Please the firebase project setup link below)
 2. Go to nukeoss-ui.
 3. Run command
 `npm install`
@@ -21,6 +21,8 @@ Welcome to the ScrumPokerOSS wiki!
 8. Run `ng serve` From /nukeoss-ui
 
 [Click here to get started with Angular](https://angular.io/guide/setup-local)
+
+[Setup Firebase Project](https://github.com/ScrumPokerOSS/scrumpokeross/wiki/How-to-get-started)
 
 ### For any queries, Please contact our team.
 
