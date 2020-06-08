@@ -9,7 +9,7 @@ Welcome to the ScrumPokerOSS wiki!
 
 ## How to use: 
 
-1. https://scrumpoker-3a0ac.web.app/
+1. https://scrumpokeross.web.app/
 
 2. How to deploy it in private firebase project 
     1. Download the local copy of repository.
