@@ -20,6 +20,8 @@ Welcome to the ScrumPokerOSS wiki!
        1. `npm install firebase-functions@latest firebase-admin@latest --save`     
        2. `npm install -g firebase-tools`
        3. `npm install cors`
+       4. `firebase init`
+       5. Select all the options and please do not overwrite any file rather you can skip wherever it's needed to overwrite.
     6. Go back to Home and run : firebase deploy
     7. Open the link and you are ready to go.
 
