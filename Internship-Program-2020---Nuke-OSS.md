@@ -28,13 +28,13 @@ The Internship shows a variety of projects that you can apply for, based on the 
 
 5. Create a brief proposal based on your understanding over the project.
 
-6. Fill the form before the last date. (Form will close as per the date and time method).
+6. Fill the form before the last date. (Form will close as per the date and time mentioned).
 
-7. Students will receive an email, for the status of their form.
+7. Students will receive an email, for the status of their form and will join us an online interview session.
 
-8. Selected Students will through a community bonding period of 1 month.
+8. Selected Students will receive an email and will go through a community bonding period of 1 month.
 
-9. Students will will further go through the project development period of 3 months.
+9. Students will further participate into project development period of 3 months.
 
 10. Project development period will then be categorised into 3 parts.
 
@@ -55,6 +55,26 @@ The Internship shows a variety of projects that you can apply for, based on the 
 5. Check our demo proposal, Although you can modify the proposal based on your project.
 
 6. Please make sure to create your proposal in google docs.
+
+## Acceptance Criteria
+
+1. You must be at least 18 years of age when you register
+2. You must currently be a full or part-time student (or have been accepted and committed to the fall term) at an accredited university as of the date accepted student proposals are announced
+3. You must be eligible to work in the country you will reside in during the program
+
+#### All applicants will need to provide proof of enrollment to an accredited educational institution.
+
+## Accepted Documents
+
+1. A scanned copy of your student identification card demonstrating that you will be enrolled on December 01, 2020. If your card does not have an explicit date on it, it must indicate in some way that you are enrolled for the 2020 school year. An identification card that only contains the date you started school is not acceptable.
+
+2. A letter from your college student affairs or admissions office stating that you are enrolled as a student for a time period that includes December 01, 2020. This letter must:
+
+* be on school letterhead
+* display a school seal or logo
+* contain a signature and phone number of a representative from the admissions office
+
+#### Any acceptance letter submitted by the students, does not confirm his/her selection for the internship program.
 
 **************************************************************************************************************************
 
