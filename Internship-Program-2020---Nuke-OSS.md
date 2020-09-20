@@ -28,6 +28,7 @@ The Internship shows a variety of projects that you can apply for, based on the 
 5. Create a brief proposal based on your understanding over the project.
 
 6. Fill the form before the last date. (Form will close as per the date and time mentioned).
+[Click here to Apply](https://forms.gle/qs97Qrg3idhaiZU16)
 
 7. Students will receive an email, for the status of their form and will join us an online interview session.
 
