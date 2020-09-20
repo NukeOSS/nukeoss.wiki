@@ -17,12 +17,11 @@ The Internship shows a variety of projects that you can apply for, based on the 
 
 ## How it works: 
 
-1. Check the Applicant acceptance criteria.
+1. Check the Applicant acceptance criteria. [Click here to view Acceptance Criteria](https://github.com/NukeOSS/nukeoss/wiki/Internship-Program-2020---Nuke-OSS#acceptance-criteria)
 
-2. Collect all the proof of document.
+2. Collect all the proof of document. [Accepted document list](https://github.com/NukeOSS/nukeoss/wiki/Internship-Program-2020---Nuke-OSS#accepted-documents)
 
-3. Check the listed Project.
-[Project List](https://github.com/NukeOSS/nukeoss/projects)
+3. Check the listed Project. [Project List](https://github.com/NukeOSS/nukeoss/projects)
 
 4. Understand the requirement of the project that you want to apply for.
 
